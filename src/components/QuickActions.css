@@ -1,0 +1,59 @@
+.quick-actions{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+    margin-top:25px;
+}
+
+.action-card{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.action-card:hover{
+
+    transform:translateY(-10px);
+
+    background:rgba(255,255,255,.12);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.35);
+}
+
+.action-icon{
+
+    font-size:48px;
+
+    color:#ff4d6d;
+
+    margin-bottom:18px;
+}
+
+.action-card h3{
+
+    color:white;
+
+    margin-bottom:12px;
+}
+
+.action-card p{
+
+    color:#cbd5e1;
+
+    font-size:14px;
+
+    line-height:1.6;
+}

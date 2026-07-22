@@ -1,0 +1,78 @@
+.contacts-page{
+    min-height:100vh;
+    background:#081120;
+    color:white;
+    padding:40px;
+}
+
+.contacts-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.contacts-header h1{
+    font-size:42px;
+}
+
+.contacts-header p{
+    color:#cbd5e1;
+    margin-top:10px;
+}
+
+.contacts-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.contact-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.35);
+}
+
+.contact-icon{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    font-size:35px;
+    color:white;
+    margin-bottom:20px;
+}
+
+.contact-card h2{
+    margin-bottom:10px;
+}
+
+.contact-card h3{
+    color:#ff4d6d;
+    margin-bottom:20px;
+}
+
+.call-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.call-btn:hover{
+    background:#ff2d55;
+}
